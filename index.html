@@ -1,131 +1,19 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - TK Video Comment Exporter</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
-      line-height: 1.7;
-      color: #3D3128;
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 32px 20px 48px;
-      background: #FFF7EC;
-    }
-    h1 { font-size: 26px; margin-bottom: 8px; }
-    h2 { font-size: 18px; margin-top: 28px; color: #F2620F; }
-    p, li { font-size: 15px; color: #333; }
-    .meta { color: #666; font-size: 14px; margin-bottom: 24px; }
-    .card {
-      background: #fff;
-      border-radius: 12px;
-      padding: 24px;
-      border: 1px solid #F5DFC8;
-    }
-    a { color: #F2620F; }
-    hr { border: none; border-top: 1px solid #F5DFC8; margin: 32px 0; }
-    .en { margin-top: 40px; }
-  </style>
-</head>
-<body>
-  <div class="card">
-    <h1>隐私政策</h1>
-    <p class="meta">TK Video Comment Exporter · 最后更新：2026-07-25</p>
-
-    <p>本隐私政策说明 Chrome 扩展「TK Video Comment Exporter / TK视频评论导出」（以下简称「本扩展」）如何收集、使用与保护您的信息。</p>
-
-    <h2>1. 我们收集的信息</h2>
-    <ul>
-      <li><strong>订阅邮箱</strong>：用于登录、订阅校验、试用次数统计与支付后开通服务。</li>
-      <li><strong>设备标识符</strong>：本地生成的匿名 deviceId，用于授权校验，不包含个人身份信息。</li>
-      <li><strong>本地存储数据</strong>：登录状态（token、到期时间、试用剩余次数）保存在您浏览器的 chrome.storage.local 中。</li>
-      <li><strong>试用使用记录</strong>：每个邮箱的试用导出次数（最多 3 次）记录在我们的授权服务器，用于防止滥用。</li>
-      <li><strong>TikTok 页面数据</strong>：仅在您主动点击「导出」时，从当前视频页读取评论内容用于生成 Excel，不会后台持续采集。</li>
-    </ul>
-
-    <h2>2. 信息如何使用</h2>
-    <ul>
-      <li>验证订阅是否有效、展示到期时间或试用剩余次数；</li>
-      <li>统计并限制免费试用次数（每邮箱 3 次，每次最多 200 条评论）；</li>
-      <li>在您支付完成后开通或续期订阅；</li>
-      <li>将评论导出为您本地下载的 Excel 文件。</li>
-    </ul>
-
-    <h2>3. 免费试用说明</h2>
-    <ul>
-      <li>新用户每个邮箱可免费试用 3 次评论导出，每次最多 200 条；</li>
-      <li>试用次数与邮箱绑定，记录在授权服务器；</li>
-      <li>试用用完后需订阅方可继续使用完整功能（订阅用户可不限条数导出）。</li>
-    </ul>
-
-    <h2>4. 数据共享与第三方</h2>
-    <p>为提供订阅、试用与支付服务，以下数据会发送至我们的授权服务器（Supabase）：</p>
-    <ul>
-      <li>邮箱地址、订阅状态、试用使用次数、订单记录（由支付平台回调写入）。</li>
-    </ul>
-    <p>支付通过第三方支付服务（ZPay / 支付宝）完成，付款过程遵循相应支付平台隐私政策。本扩展不收集或存储您的支付密码、银行卡号。</p>
-    <p>除上述情形外，我们不会出售、出租或向无关第三方分享您的个人信息。</p>
-
-    <h2>5. 数据存储与安全</h2>
-    <ul>
-      <li>订阅与试用数据存储在 Supabase 数据库，传输使用 HTTPS 加密；</li>
-      <li>本地登录信息仅保存在您的浏览器中，卸载扩展后可清除；</li>
-      <li>我们采取合理技术措施保护服务安全，但无法保证绝对安全。</li>
-    </ul>
-
-    <h2>6. 数据保留</h2>
-    <ul>
-      <li>订阅记录在订阅有效期内保留，到期后您将无法使用付费功能；</li>
-      <li>试用使用记录按运营需要保留，用于防止重复试用；</li>
-      <li>订单记录按运营与对账需要保留，您可申请删除账户相关数据。</li>
-    </ul>
-
-    <h2>7. 您的权利</h2>
-    <ul>
-      <li>在扩展内退出登录以清除本地授权信息；</li>
-      <li>联系我们查询、更正或删除与邮箱相关的订阅与试用数据。</li>
-    </ul>
-
-    <h2>8. 儿童隐私</h2>
-    <p>本扩展面向内容创作者与运营人员，不面向 13 岁以下儿童，也不会故意收集儿童个人信息。</p>
-
-    <h2>9. 政策变更</h2>
-    <p>我们可能更新本政策，更新后的版本将发布于此页面并注明日期。</p>
-
-    <h2>10. 联系我们</h2>
-    <p>
-      如有隐私相关问题，请联系：<br />
-      邮箱：<a href="mailto:henrychen88@163.com">henrychen88@163.com</a>
-    </p>
-
-    <hr />
-
-    <div class="en">
-      <h1>Privacy Policy</h1>
-      <p class="meta">TK Video Comment Exporter · Last updated: July 25, 2026</p>
-
-      <p>This Privacy Policy describes how the Chrome extension "TK Video Comment Exporter" collects, uses, and protects your information.</p>
-
-      <h2>1. Information We Collect</h2>
-      <ul>
-        <li><strong>Email</strong> — for login, subscription verification, trial usage tracking, and activation after payment.</li>
-        <li><strong>Device identifier</strong> — an anonymous locally generated deviceId for license checks.</li>
-        <li><strong>Local storage</strong> — login state (token, expiry, trial remaining) in chrome.storage.local.</li>
-        <li><strong>Trial usage</strong> — export count per email (max 3 trials) stored on our license server.</li>
-        <li><strong>TikTok page data</strong> — comments read only when you click Export.</li>
-      </ul>
-
-      <h2>2. Free Trial</h2>
-      <p>New users get 3 free exports per email (up to 200 comments each). Trial usage is tracked server-side and linked to your email.</p>
-
-      <h2>3. Sharing & Security</h2>
-      <p>We send email, subscription status, trial counts, and order records to Supabase over HTTPS. Payments are processed by ZPay/Alipay. We do not sell your personal information.</p>
-
-      <h2>4. Contact</h2>
-      <p>Email: <a href="mailto:henrychen88@163.com">henrychen88@163.com</a></p>
-    </div>
-  </div>
-</body>
-</html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>TT Video Comment Exporter · 隐私与支持</title>
+<style>*{box-sizing:border-box}body{margin:0;color:#192b32;font:16px/1.85 -apple-system,BlinkMacSystemFont,sans-serif;background:#f5f7f8}main{max-width:780px;margin:auto;padding:40px 6vw 72px;background:white;min-height:100vh;border-top:7px solid #703b85}h1,h2{line-height:1.35;color:#3c204c}h1{font-size:30px;margin:16px 0}h2{font-size:19px;margin-top:32px}a,b{color:#703b85}p,li{margin:10px 0}small{color:#62717b}strong{font-size:13px;letter-spacing:.09em;color:#703b85}</style></head><body><main><strong>TT Video Comment Exporter</strong><h1>隐私政策与使用支持</h1><small>生效日期 2027 年 1 月 1 日 · 适用于 Chrome 及兼容的桌面浏览器</small>
+<p>本政策适用于 <b>TT Video Comment Exporter 3.0</b> 及原 <b>TK Video Comment Exporter 2.x</b>，即同一个 Chrome 扩展。它帮助用户把 TikTok 视频和图集的评论整理为本地 Excel 文件。本产品由第三方独立开发，与 TikTok 和浏览器商店无官方关联。</p>
+<h2>评论和视频数据</h2>
+<p>点击图标后，我们会识别当前 TikTok 链接。启动任务后，扩展在所选 TikTok 页面使用站点已有的会话请求数据，解析分享链接时也会访问 TikTok。仅处理用户选择的视频或图集链接、评论和回复、作者 ID 与昵称、评论 ID、时间、点赞和回复数。扩展不会读取您的 TikTok 密码或导出 Cookie。仅处理您有权访问的数据，请遵守平台规则。</p>
+<p>筛选、去重、关键词匹配、高频词统计、分视频汇总及 Excel 生成均在浏览器内完成。评论、作者信息和视频链接不会发送至开发者的账号服务、支付服务或第三方分析平台。3.0 仅在本机保存最近一次任务，点击「清空结果」、退出账号或卸载可清除。已下载文件由您自行保管和删除。</p>
+<h2>登录、升级与找回账号</h2>
+<p>3.0 用邮箱标识账号，无需验证邮箱。请使用独立密码，切勿使用邮箱本身的密码。邮箱和登录凭据经 HTTPS 发送到本产品使用的 Supabase 服务，服务端保存邮箱、加盐的密码校验值、恢复码及会话的摘要、订阅到期时间、试用任务随机编号和次数。浏览器本地保存登录会话与会员状态，会话最长 30 天，联网退出可提前撤销。新用户保存一次性恢复码后可自行重设密码。请勿向任何人提供密码、会话或恢复码。</p>
+<p>旧版使用邮箱与本机生成的设备标识及授权凭据。升级时在原浏览器选择「注册 / 升级」，用原邮箱设置独立密码。扩展会将已有的设备标识和匹配的旧版凭据发送至账号服务，核对后继承原试用余额及会员期限。换机前请先完成升级。原设备不可用时，可凭原订单联系支持人工核实。</p>
+<h2>试用、支付与订单</h2>
+<p>每个邮箱可试用 3 次，每次 1 个视频、最多 200 条主评论。3.0 以取得首条有效主评论计次。会员支持每批 2–50 个视频，导出不设条数上限，实际数量取决于平台返回及本机资源。</p>
+<p>1、3、6 个月分别为 ¥25、¥70、¥140，人民币一次支付，不自动续费。本扩展独立计费，使用 ZPay 及支付宝处理支付，Chrome 商店不负责收款。付款服务会收到订单号、套餐、金额和客户端 IP。开发者保存账号与订单、支付状态、交易流水、时间和售后请求的对应关系，不接收银行卡号和支付密码。3.0 在本机生成付款码，不把邮箱作为下单参数传给支付平台。旧版下单可能附带邮箱，旧版还可能向 api.qrserver.com 提交支付链接生成二维码。</p>
+<p>在「我的订单」可查询开通状态、申请核查未到账款项或申请退款。申请由客服人工处理。付款后请先查单，避免重复支付。</p>
+<h2>共享、保留与删除</h2>
+<p>网络请求会向相应的服务商提供 IP 等必要网络信息。账号服务使用短期限流记录防止滥用，不读取精确地理位置。信息仅用于上述功能、必要托管和支付处理或依法应做的披露。我们不出售数据，不将数据用于广告或信用评估，并遵守 Chrome 网上应用店用户数据政策的有限使用要求。本扩展面向成年卖家、运营者和创作者，不面向 13 岁以下儿童。</p>
+<p>账号和试用信息在账号存在期间保留，支付及售后记录按履约、对账和必要的财务留存要求保留。退出或卸载不会删除服务端账号。若需查询、更正、删除账号或处理付款问题，请通过注册邮箱联系支持并注明扩展名称，付款相关问题请附订单号。经核验后处理，法律要求留存的记录除外。本页将标明政策更新日期。</p>
+<h2>联系开发者 · Support</h2><p><a href="mailto:henrychen88@163.com">henrychen88@163.com</a></p>
+<h2>Privacy summary</h2><p>TT Video Comment Exporter 3.0 updates TK Video Comment Exporter 2.x. Selected TikTok comments and replies are processed locally. Supabase handles email-based accounts, password verification, legacy device checks, sessions, trials, support requests and subscription records. Requests include IP addresses. ZPay and Alipay process optional payments. Version 3 creates QR codes locally. Older versions may send the account email to the payment provider and the payment link to a QR service. We do not sell data or use it for advertising. Contact support for access, deletion or payment issues. Never share your password or recovery code.</p>
+</main></body></html>
